@@ -36,6 +36,7 @@
 - [CrowdSec](https://www.crowdsec.net/) — Collaborative security engine
 - [Grafana](https://grafana.com/) + [Prometheus](https://prometheus.io/) — Metrics and alerting
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) — Self-hosted uptime monitoring
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) — Self-hosted website availability, TLS certificate and domain expiry monitoring.
 - [Graylog](https://graylog.org/) — Log management and analysis
 
 ## Secrets Management
