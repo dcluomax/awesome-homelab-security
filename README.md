@@ -44,6 +44,7 @@
 - [SOPS](https://github.com/getsops/sops) — Encrypted file editor for GitOps
 - [External Secrets Operator](https://external-secrets.io/) — K8s secrets from external stores
 - [Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) — Encrypt secrets for GitOps
+- [trstctl](https://github.com/ctlplne/trstctl) — Self-hosted store for rotating secrets and issuing temporary database credentials (BUSL-1.1 core).
 
 ## Backup & Recovery
 
